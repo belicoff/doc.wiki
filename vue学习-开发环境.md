@@ -9,7 +9,12 @@
 淘宝的cnpm命令管理工具可以代替默认的npm管理工具：$ npm install -g cnpm --registry=https://registry.npm.taobao.org
 以全局vue-cli脚手架，输入命令：cnpm install --global vue-cli
 ```
-# 一、开发工具
+# 三、构建项目
+```
+vue init webpack/webpack-simple projectName
+有选项的都选N，实际应用时可以自己添加。或者创建自己的脚本架选择自己脚本架。
+```
+# 四、开发工具
 ```
 1 下载visual studio code
 2 优化的使用vscode开发vue
