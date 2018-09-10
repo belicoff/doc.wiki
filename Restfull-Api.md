@@ -12,3 +12,18 @@
 ```
 npm install json-server --save
 ```
+# 四、启动
+```
+1、修改package.json =》scripts=》"json:server": "json-server --watch db.json"
+2、创建db.json
+{
+    "users": [
+        {"name":"miss zhao",   "phone":"88888888",  "email":"88888888@qq.com", "companyId":1},
+        {"name":"miss zhao",   "phone":"666666",  "email":"666666@qq.com", "companyId":1}
+    ],
+    "companies":[
+        {"id":1,    "name":"神秘组织"}
+    ]
+}
+npm run json:server
+```
